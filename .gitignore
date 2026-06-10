@@ -1,0 +1,17 @@
+# Виртуальное окружение
+.venv/
+
+# Python-кэши
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Генерируемые данные и индекс (создаются скриптами)
+data/processed/
+data/index/
+
+# Кэш Hugging Face datasets
+.cache/
+
+# Системные файлы macOS
+.DS_Store
